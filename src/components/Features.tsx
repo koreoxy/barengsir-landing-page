@@ -61,9 +61,9 @@ export default function Features() {
           <motion.div
             key={feature.title}
             variants={fadeIn('up', 'spring', index * 0.1, 0.75)}
-            className="bg-surface-soft border border-hairline p-6 rounded-lg ring-primary-hover flex flex-col items-start text-left group"
+            className="bg-surface-card border border-hairline p-6 rounded-lg ring-primary-hover flex flex-col items-start text-left group"
           >
-            <div className="bg-white border border-hairline p-3 rounded-md mb-5 group-hover:scale-105 transition-transform duration-200">
+            <div className="bg-canvas border border-hairline p-3 rounded-md mb-5 group-hover:scale-105 transition-transform duration-200">
               {feature.icon}
             </div>
             <h4 className="font-sans text-lg font-bold text-ink mb-2">

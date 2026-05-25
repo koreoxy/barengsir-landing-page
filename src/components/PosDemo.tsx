@@ -12,12 +12,12 @@ interface MenuItem {
 }
 
 const MENU_ITEMS: MenuItem[] = [
-  { id: 1, name: 'Kopi Susu Aren Sir', price: 18000, category: 'Minuman', color: 'bg-orange-50 border-orange-200 text-orange-700' },
-  { id: 2, name: 'Es Taro Latte', price: 20000, category: 'Minuman', color: 'bg-purple-50 border-purple-200 text-purple-700' },
-  { id: 3, name: 'Matcha Creamy', price: 21000, category: 'Minuman', color: 'bg-green-50 border-green-200 text-green-700' },
-  { id: 4, name: 'Roti Bakar Cokelat', price: 15000, category: 'Makanan', color: 'bg-amber-50 border-amber-200 text-amber-700' },
-  { id: 5, name: 'Croissant Butter', price: 22000, category: 'Makanan', color: 'bg-yellow-50 border-yellow-200 text-yellow-700' },
-  { id: 6, name: 'Kentang Goreng Keju', price: 17000, category: 'Makanan', color: 'bg-red-50 border-red-200 text-red-700' },
+  { id: 1, name: 'Kopi Susu Aren Sir', price: 18000, category: 'Minuman', color: 'bg-orange-500/10 border-orange-500/25 text-orange-600 dark:text-orange-400' },
+  { id: 2, name: 'Es Taro Latte', price: 20000, category: 'Minuman', color: 'bg-purple-500/10 border-purple-500/25 text-purple-600 dark:text-purple-400' },
+  { id: 3, name: 'Matcha Creamy', price: 21000, category: 'Minuman', color: 'bg-green-500/10 border-green-500/25 text-green-600 dark:text-green-400' },
+  { id: 4, name: 'Roti Bakar Cokelat', price: 15000, category: 'Makanan', color: 'bg-amber-500/10 border-amber-500/25 text-amber-600 dark:text-amber-400' },
+  { id: 5, name: 'Croissant Butter', price: 22000, category: 'Makanan', color: 'bg-yellow-500/10 border-yellow-500/25 text-yellow-600 dark:text-yellow-400' },
+  { id: 6, name: 'Kentang Goreng Keju', price: 17000, category: 'Makanan', color: 'bg-red-500/10 border-red-500/25 text-red-600 dark:text-red-400' },
 ];
 
 export default function PosDemo() {
@@ -110,7 +110,7 @@ export default function PosDemo() {
                     onClick={() => setActiveCategory(cat)}
                     className={`px-3 py-1 text-xs font-semibold rounded-sm transition-all duration-200 cursor-pointer ${
                       activeCategory === cat
-                        ? 'bg-white text-ink shadow-xs'
+                        ? 'bg-canvas text-ink shadow-xs'
                         : 'text-muted hover:text-ink'
                     }`}
                   >
@@ -126,7 +126,7 @@ export default function PosDemo() {
                 <div
                   key={item.id}
                   onClick={() => addToCart(item)}
-                  className="bg-white border border-hairline p-4 rounded-md cursor-pointer hover:ring-2 hover:ring-primary transition-all duration-200 flex flex-col justify-between h-36 group relative select-none"
+                  className="bg-surface-card border border-hairline p-4 rounded-md cursor-pointer hover:ring-2 hover:ring-primary transition-all duration-200 flex flex-col justify-between h-36 group relative select-none"
                 >
                   <div className="space-y-1">
                     <span className={`text-[9px] font-bold tracking-wider uppercase px-2 py-0.5 rounded-full border ${item.color.split(' ')[0]} ${item.color.split(' ')[1]} ${item.color.split(' ')[2]}`}>
@@ -168,7 +168,7 @@ export default function PosDemo() {
                 <AnimatePresence initial={false}>
                   {cart.length === 0 ? (
                     <div className="flex flex-col items-center justify-center py-10 text-center gap-2 my-auto">
-                      <div className="bg-white p-3 rounded-full border border-hairline text-muted-soft">
+                      <div className="bg-canvas p-3 rounded-full border border-hairline text-muted-soft">
                         <Receipt className="h-6 w-6" />
                       </div>
                       <p className="text-xs text-muted max-w-[200px]">Belum ada produk dipilih. Klik menu di kiri untuk menambah.</p>
@@ -286,7 +286,7 @@ export default function PosDemo() {
 
                       <button
                         onClick={resetAfterSuccess}
-                        className="w-full bg-ink text-white hover:bg-body py-2.5 rounded-sm text-xs font-bold transition-colors cursor-pointer mt-4"
+                        className="w-full bg-ink text-canvas hover:bg-body py-2.5 rounded-sm text-xs font-bold transition-colors cursor-pointer mt-4"
                       >
                         Selesai & Transaksi Baru
                       </button>

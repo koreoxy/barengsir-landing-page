@@ -111,18 +111,18 @@ export default function Hero() {
                 <div className="h-8 bg-surface-soft border border-hairline rounded-sm flex items-center px-2 text-[10px] text-muted-soft">Pencarian menu...</div>
                 <div className="grid grid-cols-2 gap-2">
                   <div className="bg-surface-soft border border-hairline p-2 rounded-sm space-y-1">
-                    <div className="w-full h-12 bg-white border border-hairline rounded-xs" />
+                    <div className="w-full h-12 bg-canvas border border-hairline rounded-xs" />
                     <p className="text-[10px] font-bold text-ink">Kopi Susu</p>
                     <p className="text-[8px] text-muted">Rp 18.000</p>
                   </div>
                   <div className="bg-surface-soft border border-hairline p-2 rounded-sm space-y-1">
-                    <div className="w-full h-12 bg-white border border-hairline rounded-xs" />
+                    <div className="w-full h-12 bg-canvas border border-hairline rounded-xs" />
                     <p className="text-[10px] font-bold text-ink">Roti Cokelat</p>
                     <p className="text-[8px] text-muted">Rp 15.000</p>
                   </div>
                 </div>
               </div>
-
+ 
               {/* Right cart panel */}
               <div className="bg-surface-soft border border-hairline p-2 rounded-sm flex flex-col justify-between">
                 <div className="space-y-1.5">
@@ -148,7 +148,7 @@ export default function Hero() {
               </div>
             </div>
           </motion.div>
-
+ 
           {/* Floating Element 1: Revenue Analytics Widget */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -169,12 +169,12 @@ export default function Hero() {
             <div>
               <p className="text-[10px] font-semibold text-muted font-sans">Omzet Hari Ini</p>
               <p className="text-sm font-bold text-ink font-sans">Rp 2.450.000</p>
-              <span className="text-[8px] font-bold text-green-500 bg-green-50 px-1 py-0.5 rounded-full">
+              <span className="text-[8px] font-bold text-green-500 bg-green-500/10 px-1 py-0.5 rounded-full">
                 +25.4%
               </span>
             </div>
           </motion.div>
-
+ 
           {/* Floating Element 2: Alert Notification Widget */}
           <motion.div
             initial={{ opacity: 0, y: -20 }}
@@ -195,7 +195,7 @@ export default function Hero() {
             <div>
               <p className="text-[10px] font-semibold text-muted font-sans">Peringatan Stok</p>
               <p className="text-xs font-bold text-ink font-sans">Susu UHT Tersisa 2 Pcs</p>
-              <span className="text-[8px] font-bold text-secondary-orange bg-orange-50 px-1 py-0.5 rounded-full">
+              <span className="text-[8px] font-bold text-secondary-orange bg-secondary-orange/10 px-1 py-0.5 rounded-full">
                 Restok Segera
               </span>
             </div>

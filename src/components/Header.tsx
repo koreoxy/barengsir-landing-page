@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X, ArrowRight, Store } from 'lucide-react';
 import * as Dialog from '@radix-ui/react-dialog';
+import ThemeToggle from './ThemeToggle';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -38,6 +39,7 @@ export default function Header() {
 
       {/* Desktop Actions */}
       <div className="hidden md:flex items-center gap-4">
+        <ThemeToggle />
         <a
           href="#"
           className="font-sans text-sm font-medium text-ink hover:text-primary transition-colors py-2 px-4"
@@ -53,11 +55,12 @@ export default function Header() {
       </div>
 
       {/* Mobile Drawer Trigger (using Radix Dialog) */}
-      <div className="md:hidden">
+      <div className="flex md:hidden items-center gap-2">
+        <ThemeToggle />
         <Dialog.Root open={isOpen} onOpenChange={setIsOpen}>
           <Dialog.Trigger asChild>
             <button
-              className="p-2 text-ink hover:text-primary transition-colors focus:outline-none"
+              className="p-2 text-ink hover:text-primary transition-colors focus:outline-none cursor-pointer"
               aria-label="Toggle menu"
             >
               <Menu className="h-6 w-6" />

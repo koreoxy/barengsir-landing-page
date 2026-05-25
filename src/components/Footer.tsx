@@ -4,7 +4,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-ink text-white pt-16 pb-8 px-6 md:px-12 border-t border-border-strong">
+    <footer className="bg-[#0b0b0c] text-white pt-16 pb-8 px-6 md:px-12 border-t border-border-strong">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12 text-left">
         {/* Brand block (2 columns equivalent on desktop) */}
         <div className="lg:col-span-2 space-y-4">
